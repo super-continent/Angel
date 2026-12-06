@@ -14,6 +14,9 @@ In order to prevent rare crashes when loading into a match, it's recommended to 
 - Unmodded players can spectate modded rollback matches
 - "Save replay?" prompt now has a 10-second timer which automatically selects "No" and returns to lobby, so modded players can never accidentally stall lobbies by going AFK
 - Entering Network mode is now faster, with initialization being 3 seconds faster, and the Steam cloud sync popup notice no longer displaying upon entry
+### Better Offline Play
+- The controller button binding menu now allows players to press the buttons they want to bind in the sequence displayed on screen, without blocking the other players ability to bind controls
+- Versus mode now displays a menu after each battle, allowing players to rematch, go to character select, or go to the main menu
 ### More Display Menu Options
 - Borderless fullscreen mode
 - Windowed resolutions now go past 1080p
@@ -33,7 +36,7 @@ In order to prevent rare crashes when loading into a match, it's recommended to 
 - Pause and frame advance hotkeys
 - Save/Load state hotkeys
 - Hide battle HUD option
-
+- Game speed adjustment options for practicing at a slower pace
 ## Credits
 Thanks to [Armonté](https://github.com/Armonte) for doing much of the work that was needed to implement rollback and quick rematch
 
